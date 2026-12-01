@@ -1,17 +1,6 @@
 <div align="center">
-
-# JACOB // BLACK OPS
-
-### PRINCE JACOB | CYBERSECURITY GRADUATE
-
-**OFFENSIVE SECURITY · DEFENSIVE SECURITY · SECURITY ENGINEERING**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=800&color=FF3B3B&center=true&vCenter=true&width=750&lines=THINK+LIKE+AN+ATTACKER.;BUILD+LIKE+A+DEFENDER.;HUNT+THREATS.;AUTOMATE+SECURITY." />
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=PrinceJacob0812&style=for-the-badge&color=red)
-
+  <img src="./assets/blackops-banner.gif" width="100%" alt="JACOB BLACK OPS"/>
+</div>
 </div>
 
 ---
