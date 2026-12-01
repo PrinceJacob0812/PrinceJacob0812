@@ -33,72 +33,46 @@
 
 ---
 
-## `02 // SECURITY OPERATIONS`
+## 02 // SECURITY OPERATIONS
 
-\<table> \<tr> \<td width="50%" valign="top">
-
-### 🔴 OFFENSIVE SECURITY
-
-- Network Reconnaissance
-- Vulnerability Assessment
-- Web Application Security
-- Penetration Testing
-- Burp Suite Testing
-- Red Team Methodologies
-- Security Enumeration
-
-\</td>
-\<td width="50%" valign="top">
-
-### 🟢 DEFENSIVE SECURITY
-
-- Threat Hunting
-- Linux Telemetry
-- Security Monitoring
-- Intrusion Detection
-- Event Normalization
-- Incident Response Concepts
-- Security Automation
-
-\</td>
-\</tr>
-\</table>
+| 🔴 OFFENSIVE SECURITY | 🟢 DEFENSIVE SECURITY |
+|:---|:---|
+| Network Reconnaissance | Threat Hunting |
+| Vulnerability Assessment | Linux Telemetry |
+| Web Application Security | Security Monitoring |
+| Penetration Testing | Intrusion Detection |
+| Burp Suite Testing | Event Normalization |
+| Red Team Methodologies | Security Automation |
 
 ---
 
-## `03 // TECHNICAL ARSENAL`
+## 03 // TECHNICAL ARSENAL
 
-**01 — PENETRATION TESTING**
+### OFFENSIVE SECURITY
 
+![Nmap](https://img.shields.io/badge/Nmap-red?style=for-the-badge)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-orange?style=for-the-badge)
+![Metasploit](https://img.shields.io/badge/Metasploit-blue?style=for-the-badge)
+![Nessus](https://img.shields.io/badge/Nessus-00AEEF?style=for-the-badge)
 
+### NETWORK SECURITY
 
+![Wireshark](https://img.shields.io/badge/Wireshark-blue?style=for-the-badge)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-blue?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-yellow?style=for-the-badge)
 
-\
+### SECURITY MONITORING
 
+![Falco](https://img.shields.io/badge/Falco-cyan?style=for-the-badge)
+![Tetragon](https://img.shields.io/badge/Tetragon-purple?style=for-the-badge)
+![Kafka](https://img.shields.io/badge/Kafka-black?style=for-the-badge)
 
-**02 — NETWORK & OPERATING SYSTEMS**
+### DEVELOPMENT
 
-
-\
-
-
-**03 — MONITORING & THREAT DETECTION**
-
-
-\
-
-
-**04 — DEVELOPMENT & INFRASTRUCTURE**
-
-
-
-
-
-\
-
-
----
-
+![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge)
+![React](https://img.shields.io/badge/React-cyan?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-blue?style=for-the-badge)
 ## `04 // CLASSIFIED PROJECTS`
 
 ### 🔴 PROJECT 01 — eBPF AUTONOMOUS THREAT-HUNTING SOC
