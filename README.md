@@ -588,21 +588,14 @@ open-source contributions and technical collaboration.
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:DC2626,50:7B2CBF,100:16A34A"/>
-
-<br/>
-
-<b>END OF TRANSMISSION // JACOB BLACK OPS</b>
-
-</div>
-
-<!-- END OF README -->
-<br/><br/>
-
-<!-- ANIMATED FOOTER -->
-
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:16A34A,50:7B2CBF,100:DC2626&animation=twinkling"/>
 
 **END OF TRANSMISSION // JACOB BLACK OPS**
 
 </div>
+<br/>
+
+
+<!-- END OF README -->
+<br/><br/>
+
