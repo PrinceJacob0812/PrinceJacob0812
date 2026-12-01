@@ -1,101 +1,179 @@
-<div align="center">
+\<div align="center">
 
-# PRINCE JACOB
+# `JACOB // BLACK OPS`
 
-### CYBERSECURITY ENGINEER | VAPT | RED TEAM
+### PRINCE JACOB | CYBERSECURITY GRADUATE
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=800&color=FF3333&center=true&vCenter=true&width=650&lines=Penetration+Testing;Vulnerability+Assessment;Red+Team+Operations;Threat+Hunting+%26+Security+Automation" />
+**OFFENSIVE SECURITY · DEFENSIVE SECURITY · SECURITY ENGINEERING**
 
-<br>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=800&color=FF3B3B&center=true&vCenter=true&width=750&lines=THINK+LIKE+AN+ATTACKER.;BUILD+LIKE+A+DEFENDER.;HUNT+THREATS.+AUTOMATE+SECURITY.;BREAK+SYSTEMS+ETHICALLY.+SECURE+THEM+INTELLIGENTLY](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=18\&duration=2500\&pause=800\&color=FF3B3B\&center=true\&vCenter=true\&width=750\&lines=THINK+LIKE+AN+ATTACKER.;BUILD+LIKE+A+DEFENDER.;HUNT+THREATS.+AUTOMATE+SECURITY.;BREAK+SYSTEMS+ETHICALLY.+SECURE+THEM+INTELLIGENTLY)." />
 
-![Profile Views](https://komarev.com/ghpvc/?username=PrinceJacob0812&color=red&style=flat-square)
+\<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/PrinceJacob0812)
 
-</div>
+\
 
----
 
-## `whoami`
-
-Cybersecurity graduate passionate about offensive security, penetration testing, vulnerability assessment and security engineering.
-
-I enjoy exploring attack surfaces, understanding vulnerabilities, building security tools and developing practical solutions to improve system security.
-
-- 🔴 Interested in VAPT and Red Team Operations.
-- 🛡️ Exploring threat hunting and security monitoring.
-- 🐧 Working with Linux and cybersecurity tools.
-- ⚡ Developing security automation projects.
-- 🎯 Continuously improving through hands-on security labs.
+\</div>
 
 ---
 
-## `TECHNICAL ARSENAL`
+## `01 // OPERATOR PROFILE`
 
-### Offensive Security
+| FIELD           | INFORMATION                         |
+| :-------------- | :---------------------------------- |
+| OPERATOR        | Prince Jacob                        |
+| DOMAIN          | Cybersecurity                       |
+| PRIMARY TRACK   | VAPT & Penetration Testing          |
+| SECONDARY TRACK | Red Team & Threat Hunting           |
+| DEVELOPMENT     | Python, JavaScript, React, Node.js  |
+| ENVIRONMENT     | Linux, Kali Linux, Windows          |
+| LOCATION        | Chennai, India                      |
+| AVAILABILITY    | Open to Cybersecurity Opportunities |
 
-![Nmap](https://img.shields.io/badge/Nmap-2C3E50?style=for-the-badge)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge)
-![Nessus](https://img.shields.io/badge/Nessus-00AEEF?style=for-the-badge)
-![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge)
-
-### Network & System Security
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### Security Monitoring
-
-![Falco](https://img.shields.io/badge/Falco-00AEC7?style=for-the-badge)
-![Tetragon](https://img.shields.io/badge/Tetragon-6C5CE7?style=for-the-badge)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge)
-
-### Programming & Development
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
+> I am a cybersecurity graduate interested in understanding attack surfaces, identifying vulnerabilities, exploring adversarial techniques and developing security-focused solutions.
 
 ---
 
-## `FEATURED PROJECTS`
+## `02 // SECURITY OPERATIONS`
 
-### 🔴 eBPF Autonomous Threat-Hunting SOC
+\<table> \<tr> \<td width="50%" valign="top">
 
-A collaborative cybersecurity project focused on Linux telemetry, threat detection and automated security response.
+### 🔴 OFFENSIVE SECURITY
 
-- Linux telemetry collection.
-- Falco-based event monitoring.
-- Event normalization.
-- Kafka-based event pipeline.
-- Security detection and SOAR integration.
+- Network Reconnaissance
+- Vulnerability Assessment
+- Web Application Security
+- Penetration Testing
+- Burp Suite Testing
+- Red Team Methodologies
+- Security Enumeration
 
-[Explore Repository](https://github.com/PrinceJacob0812/ebpf-autonomous-threat-hunting-soc)
+\</td>
+\<td width="50%" valign="top">
+
+### 🟢 DEFENSIVE SECURITY
+
+- Threat Hunting
+- Linux Telemetry
+- Security Monitoring
+- Intrusion Detection
+- Event Normalization
+- Incident Response Concepts
+- Security Automation
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## `GITHUB INTELLIGENCE`
+## `03 // TECHNICAL ARSENAL`
 
-<div align="center">
+**01 — PENETRATION TESTING**
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=PrinceJacob0812&show_icons=true&theme=dark&hide_border=true&title_color=ff3333&icon_color=ff3333" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrinceJacob0812&layout=compact&theme=dark&hide_border=true&title_color=ff3333" />
 
-</div>
+
+\
+
+
+**02 — NETWORK & OPERATING SYSTEMS**
+
+
+\
+
+
+**03 — MONITORING & THREAT DETECTION**
+
+
+\
+
+
+**04 — DEVELOPMENT & INFRASTRUCTURE**
+
+
+
+
+
+\
+
 
 ---
 
-## `CURRENT OPERATIONS`
+## `04 // CLASSIFIED PROJECTS`
+
+### 🔴 PROJECT 01 — eBPF AUTONOMOUS THREAT-HUNTING SOC
+
+**Category:** Security Engineering | Threat Detection | SOAR
+
+A collaborative cybersecurity project focused on Linux telemetry collection, event normalization, threat detection and automated response.
+
+**Core components:**
+
+- Falco-based Linux telemetry collection.
+- Tetragon/Falco runtime security concepts.
+- Normalized security event architecture.
+- Kafka event ingestion pipeline.
+- Detection engine integration.
+- SOAR response and process containment workflows.
+
+
+
+---
+
+### 🟢 PROJECT 02 — SECURITY AUTOMATION
+
+Exploring Python-based security automation, vulnerability analysis and practical security tooling.
+
+### 🔵 PROJECT 03 — WEB & APPLICATION SECURITY
+
+Building and studying web applications to understand application architecture, attack surfaces and security weaknesses.
+
+---
+
+## `05 // GITHUB INTELLIGENCE`
+
+\<div align="center">
+
+
+\
+
+
+**Explore my actual repositories and contribution activity below.**
+
+
+
+\</div>
+
+---
+
+## `06 // ACTIVE OPERATIONS`
 
 ```text
-[01] Web Application Security
-[02] Network Penetration Testing
-[03] Vulnerability Assessment
-[04] Linux Threat Hunting
-[05] Security Automation
-[06] Red Team Methodologies
+[01] WEB APPLICATION SECURITY
+[02] NETWORK PENETRATION TESTING
+[03] VULNERABILITY ASSESSMENT
+[04] LINUX THREAT HUNTING
+[05] SECURITY AUTOMATION
+[06] RED TEAM METHODOLOGIES
+[07] AUTONOMOUS SECURITY SYSTEMS
+```
+
+---
+
+## `07 // CONTACT & COLLABORATION`
+
+\<div align="center">
+
+Interested in cybersecurity opportunities, security research, open-source projects and technical collaboration.
+
+
+
+\<br/>
+
+### `LEARN ETHICALLY. THINK ADVERSARIALLY. DEFEND INTELLIGENTLY.`
+
+**END OF TRANSMISSION // JACOB BLACK OPS**
+
+\</div>
